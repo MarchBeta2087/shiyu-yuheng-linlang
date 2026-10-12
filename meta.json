@@ -1,0 +1,32 @@
+{
+  "title": "时雨夏滨-玉衡彩蝶-琳琅紫月",
+  "version_tag": "v1.0",
+  "type": "project",
+  "children": [
+    { "name": "00-intro.md", "type": "file"},
+    { 
+      "name": "01-shiyu", 
+      "title": "时雨夏滨", 
+      "type": "directory", 
+      "children": [
+        { "name": "profile.md", "type": "file"}
+      ]
+    },
+    { 
+      "name": "02-yuheng", 
+      "title": "玉衡彩蝶", 
+      "type": "directory", 
+      "children": [
+        { "name": "profile.md", "type": "file"}
+      ]
+    },
+    { 
+      "name": "03-linlang", 
+      "title": "琳琅紫月", 
+      "type": "directory", 
+      "children": [
+        { "name": "profile.md", "type": "file"}
+      ]
+    }
+  ]
+}

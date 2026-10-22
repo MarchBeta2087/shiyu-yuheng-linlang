@@ -1,6 +1,6 @@
 {
   "title": "时雨夏滨-玉衡彩蝶-琳琅紫月",
-  "version_tag": "v1.0",
+  "version_tag": "v1.0.1",
   "type": "project",
   "children": [
     { "name": "00-intro.md", "type": "file"},

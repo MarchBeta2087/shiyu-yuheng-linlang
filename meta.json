@@ -1,9 +1,10 @@
 {
   "title": "时雨夏滨-玉衡彩蝶-琳琅紫月",
-  "version_tag": "v2.0.0",
+  "version_tag": "v2.1.0",
   "type": "project",
   "children": [
     { "name": "00-intro.md", "type": "file"},
+    { "name": "current_situation.md", "type": "file"},
     { 
       "name": "01-shiyu", 
       "title": "时雨夏滨", 
